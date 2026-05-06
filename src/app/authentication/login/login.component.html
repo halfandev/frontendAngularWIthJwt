@@ -1,0 +1,23 @@
+<div class="page">
+  <div class="login-container">
+    <h2>Login</h2>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onLogin()" autocomplete="off">
+      <div class="input-group">
+        <label>Email</label>
+        <input type="text" placeholder="Enter your email" required formControlName="email"   autocomplete="email"> 
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" placeholder="Enter your password" required formControlName="password"   autocomplete="current-password">
+      </div>
+
+      <button type="submit" class="login-btn">Sign In</button>
+    </form>
+
+    <div class="extra">
+      <p>Don't have an account? <a routerLink="/signup">Register</a></p>
+    </div>
+  </div>
+</div>
